@@ -285,6 +285,7 @@ a{color:#F3EDE4}a:hover{color:#F4C7B0}
 
 </div>
 
+<script>(function(){var v=document.querySelector('video');if(!v)return;var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm){v.removeAttribute('autoplay');v.pause();return;}v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.playsInline=true;function go(){var p=v.play();if(p&&p.catch)p.catch(function(){});}var evs=['pointerdown','touchstart','keydown','scroll','wheel'];function onUser(){go();if(!v.paused){evs.forEach(function(e){window.removeEventListener(e,onUser);});}}evs.forEach(function(e){window.addEventListener(e,onUser,{passive:true});});if(v.readyState>=2)go();else v.addEventListener('loadeddata',go,{once:true});v.addEventListener('canplay',go,{once:true});document.addEventListener('visibilitychange',function(){if(!document.hidden&&v.paused)go();});})();</script>
 <script>document.querySelectorAll('.g-mnav a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();});});</script>
 </body>
 </html>
